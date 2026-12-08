@@ -10,7 +10,7 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| [3SUM](https://github.com/Anchen-AI4Math/3sum) | 算法指数研究、解析证书与成果归档 · [DOI](https://doi.org/10.5281/zenodo.23408567) |
+| [3SUM](https://github.com/Anchen-AI4Math/3sum) | 算法指数研究与成果归档 · [1.960614 Lean 证书](https://github.com/Anchen-AI4Math/three-sum-1960614) · [DOI](https://doi.org/10.5281/zenodo.23408567) |
 | [Average Sensitivity](https://github.com/Anchen-AI4Math/average-sensitivity-lean) | 多项式阈值函数平均敏感度与 Lean 证明 ; [1881/500: Lean Verified](https://github.com/bigospeedrun/verifier/issues/49#issuecomment-6364666620) · [DOI](https://doi.org/10.5281/zenodo.24596575) |
 | [Prove2Me Workspace](https://github.com/Anchen-AI4Math/prove2me_workspace) | 多课题研究、共享 Lean/Mathlib 环境与状态文档 |
 | [Sharp diagonal Hlawka](https://github.com/Anchen-AI4Math/hlawka-diagonal-certificates) | p ≥ 21 的计算机辅助证明预印本；[完整 Lean / 平台证明通过，零开放依赖](https://github.com/Anchen-AI4Math/hlawka-diagonal-certificates/blob/main/formalization/README.md)；[正式 mission / campaign 认证 21](https://prove2.me/missions/8e2bd9f5-57b1-4d55-aab4-a94532a6d6b8) · [DOI](https://doi.org/10.5281/zenodo.23444667) |
@@ -41,7 +41,7 @@ Anchen0823 为 P vs NP 协作题库完成了循环支撑上的傅里叶抵消估
 | 覆盖时间比较 | 加权无自环版本的最优常数介于 3/2 和 2；Lean 验证的是 3/2 下界构造。 | [Zenodo v2](https://doi.org/10.5281/zenodo.24681976) |
 | 加权子序列普适指数 | 游程编码下的精确删除优化算法，预印本。 | [Zenodo](https://doi.org/10.5281/zenodo.24629319) |
 | van der Waerden 下界 | 显式二染色与 Lean 证书给出 W(3,33) > 1088；不是精确值。 | [源码](https://github.com/Anchen0823/vdw-3-33-1088-lean) · [DOI](https://doi.org/10.5281/zenodo.24967144) |
-| ζ(9) 研究笔记 | 局部构造、计算与开放问题；未证明 ζ(9) 无理。 | [源码](https://github.com/Anchen0823/zeta9-research-notes) · [DOI](https://doi.org/10.5281/zenodo.22951155) |
+| ζ(9) 研究笔记 | 局部构造、计算与开放问题；未证明 ζ(9) 无理。 | [源码](https://github.com/Anchen-AI4Math/zeta9-research-notes) · [DOI](https://doi.org/10.5281/zenodo.22951155) |
 
 ## 研究工具与学习
 
