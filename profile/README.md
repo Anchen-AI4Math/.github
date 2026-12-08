@@ -33,3 +33,17 @@ Anchen0823 为 P vs NP 协作题库完成了循环支撑上的傅里叶抵消估
 各课题的进展和验证范围以对应仓库中的证据为准。实验观察、数学论证、形式化验证与论文发表分别记录。
 
 由 [Anchen0823](https://github.com/Anchen0823) 维护。
+
+## 预印本与计算证书
+
+| 项目 | 结果与边界 | 复现与引用 |
+| --- | --- | --- |
+| 覆盖时间比较 | 加权无自环版本的最优常数介于 3/2 和 2；Lean 验证的是 3/2 下界构造。 | [Zenodo v2](https://doi.org/10.5281/zenodo.24681976) |
+| 加权子序列普适指数 | 游程编码下的精确删除优化算法，预印本。 | [Zenodo](https://doi.org/10.5281/zenodo.24629319) |
+| van der Waerden 下界 | 显式二染色与 Lean 证书给出 W(3,33) > 1088；不是精确值。 | [源码](https://github.com/Anchen0823/vdw-3-33-1088-lean) · [DOI](https://doi.org/10.5281/zenodo.24967144) |
+| ζ(9) 研究笔记 | 局部构造、计算与开放问题；未证明 ζ(9) 无理。 | [源码](https://github.com/Anchen0823/zeta9-research-notes) · [DOI](https://doi.org/10.5281/zenodo.22951155) |
+
+## 研究工具与学习
+
+- [MathForge](https://github.com/Anchen0823/MathForge)：记录数学尝试、Lean 验证与依赖。
+- [Lean Odyssey](https://github.com/Anchen0823/lean-odyssey)：用 Lean 4 练习本科数学证明的交互式课程。
